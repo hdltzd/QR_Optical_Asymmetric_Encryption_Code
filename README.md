@@ -1,0 +1,2 @@
+# QR_Optical_Asymmetric_Encryption_Code
+使用matlab实现对原始信息的非对称加密解密
